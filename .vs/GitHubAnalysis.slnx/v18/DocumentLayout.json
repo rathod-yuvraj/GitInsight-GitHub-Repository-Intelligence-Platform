@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Cdac\\GitHubAnalysis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\githubanalysis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\githubanalysis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\models\\languagestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\models\\languagestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\services\\analysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\controllers\\repositorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\controllers\\repositorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\services\\iservices\\ianalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\services\\iservices\\ianalysisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\services\\iservices\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\services\\iservices\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\repositorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\repositorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\infrastructure\\services\\cachewarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\infrastructure\\services\\cachewarmupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\repositoryanalysisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\repositoryanalysisdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\contributordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\contributordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\repositorymetricsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\repositorymetricsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\repositoryhealthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\repositoryhealthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\languagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\languagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\dtos\\analyzerepositoryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\dtos\\analyzerepositoryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\applications\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\applications\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|d:\\cdac\\githubanalysis\\githubanalysis\\models\\enums\\repositoryhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C00BE24-22B1-3462-ADED-A2E8002D81DA}|GitHubAnalysis\\GitHubAnalysis.csproj|solutionrelative:githubanalysis\\models\\enums\\repositoryhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Program.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Program.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Program.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:39:08.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GitHubAnalysis.csproj",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\GitHubAnalysis.csproj",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\GitHubAnalysis.csproj",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\GitHubAnalysis.csproj",
+              "RelativeToolTip": "GitHubAnalysis\\GitHubAnalysis.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-01T18:24:52.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\appsettings.json",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\appsettings.json",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\appsettings.json",
+              "RelativeToolTip": "GitHubAnalysis\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-01T18:42:18.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\GitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Services\\GitHubService.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\GitHubService.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Services\\GitHubService.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAADwv4oAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:32:08.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LanguageStats.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\LanguageStats.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Models\\LanguageStats.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\LanguageStats.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Models\\LanguageStats.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T20:20:48.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AnalysisService.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\AnalysisService.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Services\\AnalysisService.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\AnalysisService.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Services\\AnalysisService.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAqwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:33:53.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\Repository.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Models\\Repository.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\Repository.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Models\\Repository.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAqwHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:22:53.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RepositoryController.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Controllers\\RepositoryController.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Controllers\\RepositoryController.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Controllers\\RepositoryController.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Controllers\\RepositoryController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAuwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:36:39.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAnalysisService.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\IServices\\IAnalysisService.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Services\\IServices\\IAnalysisService.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\IServices\\IAnalysisService.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Services\\IServices\\IAnalysisService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA/wCgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:01:11.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGitHubService.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\IServices\\IGitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Services\\IServices\\IGitHubService.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Services\\IServices\\IGitHubService.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Services\\IServices\\IGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:30:44.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepositoryDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\RepositoryDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\RepositoryDto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvyIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:25:16.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:10:00.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CacheWarmupService.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Infrastructure\\Services\\CacheWarmupService.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Infrastructure\\Services\\CacheWarmupService.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Infrastructure\\Services\\CacheWarmupService.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Infrastructure\\Services\\CacheWarmupService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAIBJwEcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:43:11.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RepositoryAnalysisDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryAnalysisDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\RepositoryAnalysisDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryAnalysisDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\RepositoryAnalysisDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:48:45.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ContributorDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\ContributorDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\ContributorDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\ContributorDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\ContributorDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:50:24.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RepositoryMetricsDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryMetricsDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\RepositoryMetricsDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryMetricsDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\RepositoryMetricsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:50:59.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RepositoryHealthDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryHealthDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\RepositoryHealthDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\RepositoryHealthDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\RepositoryHealthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:51:31.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LanguageDto.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\LanguageDto.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\LanguageDto.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\LanguageDto.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\LanguageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:49:44.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AnalyzeRepositoryRequest.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\AnalyzeRepositoryRequest.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\DTOs\\AnalyzeRepositoryRequest.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\DTOs\\AnalyzeRepositoryRequest.cs",
+              "RelativeToolTip": "GitHubAnalysis\\DTOs\\AnalyzeRepositoryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:52:04.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Applications\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Applications\\DependencyInjection.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Applications\\DependencyInjection.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Applications\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:41:33.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RepositoryHealth.cs",
+              "DocumentMoniker": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\enums\\RepositoryHealth.cs",
+              "RelativeDocumentMoniker": "GitHubAnalysis\\Models\\enums\\RepositoryHealth.cs",
+              "ToolTip": "D:\\Cdac\\GitHubAnalysis\\GitHubAnalysis\\Models\\enums\\RepositoryHealth.cs",
+              "RelativeToolTip": "GitHubAnalysis\\Models\\enums\\RepositoryHealth.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwAMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:28:14.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

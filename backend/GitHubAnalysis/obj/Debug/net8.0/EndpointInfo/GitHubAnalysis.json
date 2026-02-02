@@ -1,0 +1,448 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "GitHub Analysis API",
+    "description": "API for analyzing GitHub repositories, metrics, and health",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Repository/analyze": {
+      "post": {
+        "tags": [
+          "Repository"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalyzeRepositoryRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalyzeRepositoryRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnalyzeRepositoryRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RepositoryAnalysisDto"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/Repository/analyze/{owner}/{name}": {
+      "get": {
+        "tags": [
+          "Repository"
+        ],
+        "parameters": [
+          {
+            "name": "owner",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RepositoryAnalysisDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/Repository/analyze/{owner}/{name}/report": {
+      "get": {
+        "tags": [
+          "Repository"
+        ],
+        "parameters": [
+          {
+            "name": "owner",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/Repository/health": {
+      "get": {
+        "tags": [
+          "Repository"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AnalyzeRepositoryRequest": {
+        "required": [
+          "RepositoryUrl"
+        ],
+        "type": "object",
+        "properties": {
+          "RepositoryUrl": {
+            "minLength": 1,
+            "type": "string",
+            "format": "uri"
+          },
+          "IncludeLanguages": {
+            "type": "boolean"
+          },
+          "IncludeContributors": {
+            "type": "boolean"
+          },
+          "IncludeMetrics": {
+            "type": "boolean"
+          },
+          "ContributorCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ContributorDto": {
+        "type": "object",
+        "properties": {
+          "Login": {
+            "type": "string",
+            "nullable": true
+          },
+          "AvatarUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "ProfileUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "Contributions": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Type": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LanguageDto": {
+        "type": "object",
+        "properties": {
+          "Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Percentage": {
+            "type": "number",
+            "format": "double"
+          },
+          "Bytes": {
+            "type": "integer",
+            "format": "int64"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
+      },
+      "RepositoryAnalysisDto": {
+        "type": "object",
+        "properties": {
+          "Repository": {
+            "$ref": "#/components/schemas/RepositoryDto"
+          },
+          "Languages": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LanguageDto"
+            },
+            "nullable": true
+          },
+          "TopContributors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContributorDto"
+            },
+            "nullable": true
+          },
+          "Metrics": {
+            "$ref": "#/components/schemas/RepositoryMetricsDto"
+          },
+          "Health": {
+            "$ref": "#/components/schemas/RepositoryHealthDto"
+          },
+          "AnalysisTimestamp": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RepositoryDto": {
+        "type": "object",
+        "properties": {
+          "FullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "Url": {
+            "type": "string",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "Homepage": {
+            "type": "string",
+            "nullable": true
+          },
+          "License": {
+            "type": "string",
+            "nullable": true
+          },
+          "DefaultBranch": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsPrivate": {
+            "type": "boolean"
+          },
+          "IsArchived": {
+            "type": "boolean"
+          },
+          "CreatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "UpdatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "LastPushedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Stars": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Forks": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Subscribers": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "OpenIssues": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Topics": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RepositoryHealthDto": {
+        "type": "object",
+        "properties": {
+          "Score": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Level": {
+            "type": "string",
+            "nullable": true
+          },
+          "Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "LastActivity": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "Strengths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          },
+          "Concerns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RepositoryMetricsDto": {
+        "type": "object",
+        "properties": {
+          "TotalContributors": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ActiveContributors": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalCommits": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalPullRequests": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalIssues": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Age": {
+            "type": "string",
+            "format": "date-span"
+          },
+          "UpdatesPerMonth": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Repository"
+    }
+  ]
+}
