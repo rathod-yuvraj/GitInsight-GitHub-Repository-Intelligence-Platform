@@ -1,21 +1,20 @@
 import { useEffect, useState } from "react";
-// import { marked } from "marked";
-import {marked } from "./Metrics"
+import { marked } from "marked";
 import { getMarkdownReport } from "../api/api";
 
-export default function MarkdownReport({ owner, name }) {
+export default function MarkdownReport({ owner, repo }) {
   const [html, setHtml] = useState("");
 
   useEffect(() => {
-    getMarkdownReport(owner, name).then(res =>
-      setHtml(marked(res.data))
+    getMarkdownReport(owner, repo).then(r =>
+      setHtml(marked(r.data))
     );
-  }, [owner, name]);
+  }, [owner, repo]);
 
   return (
-    <section>
-      <h3>Markdown Report</h3>
+    <>
+      <h3>Analysis Report</h3>
       <div dangerouslySetInnerHTML={{ __html: html }} />
-    </section>
+    </>
   );
 }

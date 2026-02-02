@@ -5,14 +5,17 @@ const api = axios.create({
   headers: { "Content-Type": "application/json" }
 });
 
-export const analyzeByName = (owner, name) =>
-  api.get(`/repository/analyze/${owner}/${name}`);
+export const analyzeByName = (owner, repo) =>
+  api.get(`/repository/analyze/${owner}/${repo}`);
 
 export const analyzeByUrl = (url) =>
   api.post(`/repository/analyze`, { repositoryUrl: url });
 
-export const getMarkdownReport = (owner, name) =>
-  api.get(`/repository/analyze/${owner}/${name}/report`, {
+export const getFileStats = (owner, repo) =>
+  api.get(`/repository/files/${owner}/${repo}`);
+
+export const getMarkdownReport = (owner, repo) =>
+  api.get(`/repository/analyze/${owner}/${repo}/report`, {
     headers: { Accept: "text/markdown" }
   });
 
